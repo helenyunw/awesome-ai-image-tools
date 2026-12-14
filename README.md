@@ -53,6 +53,7 @@ AI tools tailored for UI/UX design, 3D model texturing, and asset management.
 
 * [Canva](https://www.canva.com/) - Online design and publishing tool with integrated AI Magic Studio.
 * [Luma AI](https://lumalabs.ai/) - Create lifelike 3D models and environments from photos and videos.
+* [Klarviz](https://klarviz.app/) - Upload a photo of a room, kitchen, or garden, describe a renovation or design change, and preview a photorealistic result without 3D modeling software.
 * *(Add your future front-end file preview/3D tools here!)*
 
 ---
